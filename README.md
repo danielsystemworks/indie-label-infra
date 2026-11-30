@@ -1,11 +1,11 @@
-# indie-label-infra
+﻿# indie-label-infra
 
 Portfolio práctico de administración de sistemas, redes y ciberseguridad,
 desarrollado mediante laboratorios técnicos progresivos.
 
 El proyecto reproduce parcialmente la infraestructura IT de un sello
 discográfico independiente simulado, combinando equipos físicos,
-máquinas virtuales, servicios Linux y herramientas de administración.
+máquinas virtuales, servicios Linux y Windows y herramientas de administración.
 
 ## Objetivos técnicos
 
@@ -30,6 +30,7 @@ máquinas virtuales, servicios Linux y herramientas de administración.
 | LAB-06 | Recuperación y emulación retro | Acer Aspire 5520G — Linux Mint |
 | LAB-07 | Servidor de juegos y gestión de servicios | Acer Aspire 5520G |
 | LAB-08 | Auditoría y hardening | Acer Aspire 5520G |
+| [LAB-09](labs/LAB-09-Active-Directory/) | Active Directory, GPO, AppLocker y almacenamiento centralizado | Windows Server 2022 y Windows 11 Pro |
 
 Los laboratorios se documentan de forma independiente, con sus propios
 objetivos, procedimientos, configuraciones y evidencias.
