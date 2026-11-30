@@ -1,0 +1,2 @@
+# Scripts de referencia
+Reconstruidos a partir de las operaciones del laboratorio; no ensayados como archivos completos. Validar-Cliente y Validar-Servidor son consultas. ConfiguracionRegional reproduce las tres instrucciones utilizadas; su codificación y finales de línea pueden diferir del original, por lo que no debe sustituirse en SYSVOL sin recalcular el hash y validar la GPO. No contienen contraseñas.
